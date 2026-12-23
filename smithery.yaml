@@ -1,0 +1,13 @@
+# Smithery configuration for the hosted (remote) MailPosture MCP server.
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    required: [mailpostureApiKey]
+    properties:
+      mailpostureApiKey:
+        type: string
+        description: "MailPosture API key (mp_live_...). Get one free with 10 checks at https://mehyar.us/mcp/"
+  url: "https://mcp.mehyar.us/mcp"
+  headers:
+    Authorization: "Bearer ${mailpostureApiKey}"
