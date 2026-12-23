@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.mehyar500/mailposture",
+  "name": "us.mehyar/mailposture",
   "title": "MailPosture",
-  "description": "Check any domain's email authentication posture (SPF, DKIM, DMARC, MX) from inside your AI agent before it sends.",
+  "description": "Check any domain's SPF, DKIM, DMARC and MX posture from inside your AI agent, before it sends.",
   "version": "1.0.0",
   "websiteUrl": "https://mehyar.us/mcp/",
   "remotes": [
