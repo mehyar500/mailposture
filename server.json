@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mehyar500/mailposture",
+  "title": "MailPosture",
+  "description": "Check any domain's email authentication posture (SPF, DKIM, DMARC, MX) from inside your AI agent before it sends.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mehyar.us/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mehyar.us/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your MailPosture API key (get one free with 10 checks at https://mehyar.us/mcp/)",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {mailposture_api_key}"
+        }
+      ],
+      "variables": {
+        "mailposture_api_key": {
+          "description": "MailPosture API key, format mp_live_ followed by 48 hex characters.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      }
+    }
+  ]
+}
